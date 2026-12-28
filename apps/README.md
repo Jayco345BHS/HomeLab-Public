@@ -59,6 +59,10 @@ Below is a breakdown of each application, categorized by purpose, with explanati
   - [Termix](#termix)  
   - [Upsnap](#upsnap)  
 
+- [Local AI](#local-ai)
+  - [Open WebUI](#open-webui)
+  - [Ollama](#ollama)
+
 - [🎮 Game Servers & Hosting](#-game-servers--hosting)  
   - [AMP (Application Management Panel)](#amp-application-management-panel)  
 
@@ -318,6 +322,22 @@ A wake-on-LAN and device availability dashboard.
 
 ---
 
+## Local AI
+
+These applications were previously tested on `plex-1`; they are no longer deployed.
+
+### **Open WebUI**
+A self-hosted web interface for chatting with language models.
+- **Purpose:** Provides a browser-based chat interface.
+- **Integration:** Connected to Ollama during the local model experiment.
+
+### **Ollama**
+A local model server for downloading and running language models.
+- **Purpose:** Runs models locally and exposes an API for applications such as Open WebUI.
+- **Integration:** Used the GTX 1080 on `plex-1` to run `qwen3.5:4b` during the experiment.
+
+---
+
 ## 🎮 Game Servers & Hosting
 
 ### **AMP (Application Management Panel)**
@@ -374,6 +394,7 @@ A powerful, web-based game server management panel for hosting and controlling g
 | **Photos & Files**      | Immich, Nextcloud                                                    |
 | **Dashboards**          | Homepage, Homarr, Heimdall                                           |
 | **Access & Utilities**  | Code Server, Gitea, Termix, Upsnap                                   |
+| **Local AI (former experiment)** | Open WebUI, Ollama                                         |
 | **Game Hosting**        | AMP (Application Management Panel)                                   |
 
 ---
